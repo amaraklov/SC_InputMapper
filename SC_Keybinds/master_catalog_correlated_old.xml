@@ -1,0 +1,395 @@
+<?xml version="1.0" ?>
+<star_citizen_keybind_master_catalog name="master_catalog_correlated" generated="2026-05-21" schema="correlation-friendly-v1" source="master_catalog.xml" note="Same action entries as the prior master catalog, rewritten so description/name/action-token are mechanically aligned for easier comparison with Star Citizen exported keybind XML files." entry_count="127">
+  <notes>
+    <note>This is not a direct CIG export. It is a correlation-friendly catalog based on the same entries from master_catalog.xml.</note>
+    <note>Each bind entry has stable_id, context, category, action_name, description, and a normalized_token derived from the stable_id.</note>
+    <note>description intentionally matches action_name to avoid mismatched/misleading descriptions during manual comparison.</note>
+  </notes>
+  <entries>
+    <bind stable_id="on_foot.movement.move_forward" normalized_token="move_forward" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Move Forward" description="Move Forward" mode="press">
+      <default_binding device="keyboard_mouse">W</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.move_backward" normalized_token="move_backward" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Move Backward" description="Move Backward" mode="press">
+      <default_binding device="keyboard_mouse">S</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.strafe_left" normalized_token="strafe_left" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Strafe Left" description="Strafe Left" mode="press">
+      <default_binding device="keyboard_mouse">A</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.strafe_right" normalized_token="strafe_right" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Strafe Right" description="Strafe Right" mode="press">
+      <default_binding device="keyboard_mouse">D</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.jump" normalized_token="jump" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Jump" description="Jump" mode="press">
+      <default_binding device="keyboard_mouse">Space</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.run" normalized_token="run" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Run" description="Run" mode="hold">
+      <default_binding device="keyboard_mouse">Left Shift</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.lean_left" normalized_token="lean_left" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Lean Left" description="Lean Left" mode="press">
+      <default_binding device="keyboard_mouse">Q</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.lean_right" normalized_token="lean_right" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Lean Right" description="Lean Right" mode="press">
+      <default_binding device="keyboard_mouse">E</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.crouch" normalized_token="crouch" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Crouch" description="Crouch" mode="toggle">
+      <default_binding device="keyboard_mouse">Left Control</default_binding>
+    </bind>
+    <bind stable_id="on_foot.movement.prone" normalized_token="prone" context_id="on_foot" context="On Foot" category_id="movement" category="Movement" action_name="Prone" description="Prone" mode="toggle">
+      <default_binding device="keyboard_mouse">X</default_binding>
+      <note>StarCitizenHelp lists V for prone in one 2026 guide; Star Citizen Wiki lists X.</note>
+    </bind>
+    <bind stable_id="on_foot.interaction.interact" normalized_token="interact" context_id="on_foot" context="On Foot" category_id="interaction" category="Interaction" action_name="Interact" description="Interact" mode="press">
+      <default_binding device="keyboard_mouse">F</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.equip_sidearm" normalized_token="equip_sidearm" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Equip Sidearm" description="Equip Sidearm" mode="press">
+      <default_binding device="keyboard_mouse">1</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.equip_primary_weapon" normalized_token="equip_primary_weapon" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Equip Primary Weapon" description="Equip Primary Weapon" mode="press">
+      <default_binding device="keyboard_mouse">2</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.equip_secondary_weapon" normalized_token="equip_secondary_weapon" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Equip Secondary Weapon" description="Equip Secondary Weapon" mode="press">
+      <default_binding device="keyboard_mouse">3</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.equip_gadget" normalized_token="equip_gadget" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Equip Gadget" description="Equip Gadget" mode="press">
+      <default_binding device="keyboard_mouse">4</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.equip_melee" normalized_token="equip_melee" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Equip Melee" description="Equip Melee" mode="press">
+      <default_binding device="keyboard_mouse">5</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.unarmed_combat" normalized_token="unarmed_combat" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Unarmed Combat" description="Unarmed Combat" mode="press">
+      <default_binding device="keyboard_mouse">0</default_binding>
+    </bind>
+    <bind stable_id="on_foot.equipment.equip_medpen" normalized_token="equip_medpen" context_id="on_foot" context="On Foot" category_id="equipment" category="Equipment" action_name="Equip Medpen" description="Equip Medpen" mode="press">
+      <default_binding device="keyboard_mouse">C</default_binding>
+    </bind>
+    <bind stable_id="on_foot.weapons.reload_weapon" normalized_token="reload_weapon" context_id="on_foot" context="On Foot" category_id="weapons" category="Weapons" action_name="Reload Weapon" description="Reload Weapon" mode="press">
+      <default_binding device="keyboard_mouse">R</default_binding>
+    </bind>
+    <bind stable_id="on_foot.weapons.holster_weapon_utility" normalized_token="holster_weapon_utility" context_id="on_foot" context="On Foot" category_id="weapons" category="Weapons" action_name="Holster Weapon/Utility" description="Holster Weapon/Utility" mode="hold">
+      <default_binding device="keyboard_mouse">R</default_binding>
+    </bind>
+    <bind stable_id="on_foot.weapons.equip_grenade" normalized_token="equip_grenade" context_id="on_foot" context="On Foot" category_id="weapons" category="Weapons" action_name="Equip Grenade" description="Equip Grenade" mode="press">
+      <default_binding device="keyboard_mouse">G</default_binding>
+    </bind>
+    <bind stable_id="on_foot.suit.wipe_helmet_visor" normalized_token="wipe_helmet_visor" context_id="on_foot" context="On Foot" category_id="suit" category="Suit" action_name="Wipe Helmet Visor" description="Wipe Helmet Visor" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + X</default_binding>
+    </bind>
+    <bind stable_id="on_foot.suit.suit_light" normalized_token="suit_light" context_id="on_foot" context="On Foot" category_id="suit" category="Suit" action_name="Suit Light" description="Suit Light" mode="toggle">
+      <default_binding device="keyboard_mouse">T</default_binding>
+    </bind>
+    <bind stable_id="eva.movement.fly_forward" normalized_token="fly_forward" context_id="eva" context="Eva" category_id="movement" category="Movement" action_name="Fly Forward" description="Fly Forward" mode="press">
+      <default_binding device="keyboard_mouse">W</default_binding>
+    </bind>
+    <bind stable_id="eva.movement.fly_backward" normalized_token="fly_backward" context_id="eva" context="Eva" category_id="movement" category="Movement" action_name="Fly Backward" description="Fly Backward" mode="press">
+      <default_binding device="keyboard_mouse">S</default_binding>
+    </bind>
+    <bind stable_id="eva.movement.strafe_left" normalized_token="strafe_left" context_id="eva" context="Eva" category_id="movement" category="Movement" action_name="Strafe Left" description="Strafe Left" mode="press">
+      <default_binding device="keyboard_mouse">A</default_binding>
+    </bind>
+    <bind stable_id="eva.movement.strafe_right" normalized_token="strafe_right" context_id="eva" context="Eva" category_id="movement" category="Movement" action_name="Strafe Right" description="Strafe Right" mode="press">
+      <default_binding device="keyboard_mouse">D</default_binding>
+    </bind>
+    <bind stable_id="eva.movement.roll_left" normalized_token="roll_left" context_id="eva" context="Eva" category_id="movement" category="Movement" action_name="Roll Left" description="Roll Left" mode="press">
+      <default_binding device="keyboard_mouse">Q</default_binding>
+    </bind>
+    <bind stable_id="eva.movement.roll_right" normalized_token="roll_right" context_id="eva" context="Eva" category_id="movement" category="Movement" action_name="Roll Right" description="Roll Right" mode="press">
+      <default_binding device="keyboard_mouse">E</default_binding>
+    </bind>
+    <bind stable_id="mobiglas.interface.mobiglas" normalized_token="mobiglas" context_id="mobiglas" context="Mobiglas" category_id="interface" category="Interface" action_name="MobiGlas" description="MobiGlas" mode="toggle">
+      <default_binding device="keyboard_mouse">F1</default_binding>
+    </bind>
+    <bind stable_id="mobiglas.interface.starmap" normalized_token="starmap" context_id="mobiglas" context="Mobiglas" category_id="interface" category="Interface" action_name="Starmap" description="Starmap" mode="toggle">
+      <default_binding device="keyboard_mouse">F2</default_binding>
+    </bind>
+    <bind stable_id="mobiglas.interface.contacts_commlink" normalized_token="contacts_commlink" context_id="mobiglas" context="Mobiglas" category_id="interface" category="Interface" action_name="Contacts / Commlink" description="Contacts / Commlink" mode="toggle">
+      <default_binding device="keyboard_mouse">F11</default_binding>
+    </bind>
+    <bind stable_id="camera.view.camera" normalized_token="camera" context_id="camera" context="Camera" category_id="view" category="View" action_name="Camera" description="Camera" mode="cycle">
+      <default_binding device="keyboard_mouse">F4</default_binding>
+    </bind>
+    <bind stable_id="camera.view.look_around" normalized_token="look_around" context_id="camera" context="Camera" category_id="view" category="View" action_name="Look Around" description="Look Around" mode="toggle">
+      <default_binding device="keyboard_mouse">Z</default_binding>
+    </bind>
+    <bind stable_id="camera.movement.move_right" normalized_token="move_right" context_id="camera" context="Camera" category_id="movement" category="Movement" action_name="Move Right" description="Move Right" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Right Arrow</default_binding>
+    </bind>
+    <bind stable_id="camera.movement.move_left" normalized_token="move_left" context_id="camera" context="Camera" category_id="movement" category="Movement" action_name="Move Left" description="Move Left" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Left Arrow</default_binding>
+    </bind>
+    <bind stable_id="camera.movement.move_forward" normalized_token="move_forward" context_id="camera" context="Camera" category_id="movement" category="Movement" action_name="Move Forward" description="Move Forward" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Up Arrow</default_binding>
+    </bind>
+    <bind stable_id="camera.movement.move_backward" normalized_token="move_backward" context_id="camera" context="Camera" category_id="movement" category="Movement" action_name="Move Backward" description="Move Backward" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Down Arrow</default_binding>
+    </bind>
+    <bind stable_id="camera.movement.move_up" normalized_token="move_up" context_id="camera" context="Camera" category_id="movement" category="Movement" action_name="Move Up" description="Move Up" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Page Up</default_binding>
+    </bind>
+    <bind stable_id="camera.movement.move_down" normalized_token="move_down" context_id="camera" context="Camera" category_id="movement" category="Movement" action_name="Move Down" description="Move Down" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Page Down</default_binding>
+    </bind>
+    <bind stable_id="camera.presets.save_position" normalized_token="save_position" context_id="camera" context="Camera" category_id="presets" category="Presets" action_name="Save Position" description="Save Position" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Hold Numpad 1-9</default_binding>
+    </bind>
+    <bind stable_id="camera.presets.load_position" normalized_token="load_position" context_id="camera" context="Camera" category_id="presets" category="Presets" action_name="Load Position" description="Load Position" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Numpad 1-9</default_binding>
+    </bind>
+    <bind stable_id="camera.presets.reset_position" normalized_token="reset_position" context_id="camera" context="Camera" category_id="presets" category="Presets" action_name="Reset Position" description="Reset Position" mode="hold">
+      <default_binding device="keyboard_mouse">F4 + Numpad *</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.throttle_up" normalized_token="throttle_up" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Throttle Up" description="Throttle Up" mode="press">
+      <default_binding device="keyboard_mouse">W</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.throttle_down" normalized_token="throttle_down" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Throttle Down" description="Throttle Down" mode="press">
+      <default_binding device="keyboard_mouse">S</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.boost" normalized_token="boost" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Boost" description="Boost" mode="hold">
+      <default_binding device="keyboard_mouse">Left Shift</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.space_brake" normalized_token="space_brake" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Space Brake" description="Space Brake" mode="press">
+      <default_binding device="keyboard_mouse">X</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.strafe_left" normalized_token="strafe_left" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Strafe Left" description="Strafe Left" mode="press">
+      <default_binding device="keyboard_mouse">A</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.strafe_right" normalized_token="strafe_right" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Strafe Right" description="Strafe Right" mode="press">
+      <default_binding device="keyboard_mouse">D</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.roll_left" normalized_token="roll_left" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Roll Left" description="Roll Left" mode="press">
+      <default_binding device="keyboard_mouse">Q</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.roll_right" normalized_token="roll_right" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Roll Right" description="Roll Right" mode="press">
+      <default_binding device="keyboard_mouse">E</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.cruise_control" normalized_token="cruise_control" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Cruise Control" description="Cruise Control" mode="toggle">
+      <default_binding device="keyboard_mouse">C</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.decoupled_mode" normalized_token="decoupled_mode" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Decoupled Mode" description="Decoupled Mode" mode="toggle">
+      <default_binding device="keyboard_mouse">Left Alt + C</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.speed_limiter" normalized_token="speed_limiter" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Speed Limiter" description="Speed Limiter" mode="axis">
+      <default_binding device="keyboard_mouse">Mouse Wheel Up/Down</default_binding>
+    </bind>
+    <bind stable_id="ship.flight.lock_pitch_yaw_movement" normalized_token="lock_pitch_yaw_movement" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="Lock Pitch / Yaw Movement" description="Lock Pitch / Yaw Movement" mode="toggle">
+      <default_binding device="keyboard_mouse">Right Shift</default_binding>
+    </bind>
+    <bind stable_id="ship.systems.flight_ready" normalized_token="flight_ready" context_id="ship" context="Ship" category_id="systems" category="Systems" action_name="Flight Ready" description="Flight Ready" mode="press">
+      <default_binding device="keyboard_mouse">R</default_binding>
+    </bind>
+    <bind stable_id="ship.quantum.toggle_quantum_travel_mode" normalized_token="toggle_quantum_travel_mode" context_id="ship" context="Ship" category_id="quantum" category="Quantum" action_name="Toggle Quantum Travel Mode" description="Toggle Quantum Travel Mode" mode="toggle">
+      <default_binding device="keyboard_mouse">B</default_binding>
+    </bind>
+    <bind stable_id="ship.quantum.activate_quantum_travel" normalized_token="activate_quantum_travel" context_id="ship" context="Ship" category_id="quantum" category="Quantum" action_name="Activate Quantum Travel" description="Activate Quantum Travel" mode="hold">
+      <default_binding device="keyboard_mouse">B</default_binding>
+    </bind>
+    <bind stable_id="ship.seat.exit_seat" normalized_token="exit_seat" context_id="ship" context="Ship" category_id="seat" category="Seat" action_name="Exit Seat" description="Exit Seat" mode="hold">
+      <default_binding device="keyboard_mouse">Y</default_binding>
+    </bind>
+    <bind stable_id="ship.landing.activate_landing_mode" normalized_token="activate_landing_mode" context_id="ship" context="Ship" category_id="landing" category="Landing" action_name="Activate Landing Mode" description="Activate Landing Mode" mode="toggle">
+      <default_binding device="keyboard_mouse">N</default_binding>
+    </bind>
+    <bind stable_id="ship.landing.request_landing_take_off" normalized_token="request_landing_take_off" context_id="ship" context="Ship" category_id="landing" category="Landing" action_name="Request landing/take off" description="Request landing/take off" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + N</default_binding>
+    </bind>
+    <bind stable_id="ship.landing.auto_land" normalized_token="auto_land" context_id="ship" context="Ship" category_id="landing" category="Landing" action_name="Auto Land" description="Auto Land" mode="hold">
+      <default_binding device="keyboard_mouse">Left Control</default_binding>
+    </bind>
+    <bind stable_id="ship.view.look_around" normalized_token="look_around" context_id="ship" context="Ship" category_id="view" category="View" action_name="Look Around" description="Look Around" mode="toggle">
+      <default_binding device="keyboard_mouse">Z</default_binding>
+    </bind>
+    <bind stable_id="ship.weapons.fire_weapon_group_1_launch_missile_s" normalized_token="fire_weapon_group_1_launch_missile_s" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="Fire Weapon Group 1 / Launch Missile(s)" description="Fire Weapon Group 1 / Launch Missile(s)" mode="press">
+      <default_binding device="keyboard_mouse">Left Mouse Button</default_binding>
+    </bind>
+    <bind stable_id="ship.weapons.fire_weapon_group_2_cycle_missile_type" normalized_token="fire_weapon_group_2_cycle_missile_type" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="Fire Weapon Group 2 / Cycle Missile Type" description="Fire Weapon Group 2 / Cycle Missile Type" mode="press">
+      <default_binding device="keyboard_mouse">Right Mouse Button</default_binding>
+    </bind>
+    <bind stable_id="ship.weapons.cycle_gimbal_assist" normalized_token="cycle_gimbal_assist" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="Cycle Gimbal Assist" description="Cycle Gimbal Assist" mode="cycle">
+      <default_binding device="keyboard_mouse">G</default_binding>
+    </bind>
+    <bind stable_id="ship.missiles.missile_operator_mode" normalized_token="missile_operator_mode" context_id="ship" context="Ship" category_id="missiles" category="Missiles" action_name="Missile Operator Mode" description="Missile Operator Mode" mode="toggle">
+      <default_binding device="keyboard_mouse">Middle Mouse Button</default_binding>
+    </bind>
+    <bind stable_id="ship.missiles.increase_number_of_armed_missiles" normalized_token="increase_number_of_armed_missiles" context_id="ship" context="Ship" category_id="missiles" category="Missiles" action_name="Increase Number of Armed Missiles" description="Increase Number of Armed Missiles" mode="cycle">
+      <default_binding device="keyboard_mouse">G</default_binding>
+    </bind>
+    <bind stable_id="ship.missiles.reset_number_of_armed_missiles" normalized_token="reset_number_of_armed_missiles" context_id="ship" context="Ship" category_id="missiles" category="Missiles" action_name="Reset Number of Armed Missiles" description="Reset Number of Armed Missiles" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + G</default_binding>
+    </bind>
+    <bind stable_id="ship.countermeasures.deploy_noise" normalized_token="deploy_noise" context_id="ship" context="Ship" category_id="countermeasures" category="Countermeasures" action_name="Deploy Noise" description="Deploy Noise" mode="press">
+      <default_binding device="keyboard_mouse">J</default_binding>
+    </bind>
+    <bind stable_id="ship.countermeasures.deploy_decoy" normalized_token="deploy_decoy" context_id="ship" context="Ship" category_id="countermeasures" category="Countermeasures" action_name="Deploy Decoy" description="Deploy Decoy" mode="hold">
+      <default_binding device="keyboard_mouse">H</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.raise_shield_level_front" normalized_token="raise_shield_level_front" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Raise Shield Level Front" description="Raise Shield Level Front" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 8</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.raise_shield_level_back" normalized_token="raise_shield_level_back" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Raise Shield Level Back" description="Raise Shield Level Back" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 2</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.raise_shield_level_left" normalized_token="raise_shield_level_left" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Raise Shield Level Left" description="Raise Shield Level Left" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 4</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.raise_shield_level_right" normalized_token="raise_shield_level_right" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Raise Shield Level Right" description="Raise Shield Level Right" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 6</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.raise_shield_level_top" normalized_token="raise_shield_level_top" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Raise Shield Level Top" description="Raise Shield Level Top" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 7</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.raise_shield_level_bottom" normalized_token="raise_shield_level_bottom" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Raise Shield Level Bottom" description="Raise Shield Level Bottom" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 1</default_binding>
+    </bind>
+    <bind stable_id="ship.shields.reset_shield_level" normalized_token="reset_shield_level" context_id="ship" context="Ship" category_id="shields" category="Shields" action_name="Reset Shield Level" description="Reset Shield Level" mode="press">
+      <default_binding device="keyboard_mouse">Numpad 5</default_binding>
+    </bind>
+    <bind stable_id="ship.power.power_all" normalized_token="power_all" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Power - All" description="Power - All" mode="toggle">
+      <default_binding device="keyboard_mouse">U</default_binding>
+    </bind>
+    <bind stable_id="ship.power.power_thrusters" normalized_token="power_thrusters" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Power - Thrusters" description="Power - Thrusters" mode="toggle">
+      <default_binding device="keyboard_mouse">I</default_binding>
+    </bind>
+    <bind stable_id="ship.power.power_shields" normalized_token="power_shields" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Power - Shields" description="Power - Shields" mode="toggle">
+      <default_binding device="keyboard_mouse">O</default_binding>
+    </bind>
+    <bind stable_id="ship.power.power_weapons" normalized_token="power_weapons" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Power - Weapons" description="Power - Weapons" mode="toggle">
+      <default_binding device="keyboard_mouse">P</default_binding>
+    </bind>
+    <bind stable_id="ship.power.raise_power_to_weapons" normalized_token="raise_power_to_weapons" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Raise Power to Weapons" description="Raise Power to Weapons" mode="press">
+      <default_binding device="keyboard_mouse">F5</default_binding>
+    </bind>
+    <bind stable_id="ship.power.raise_power_to_thrusters" normalized_token="raise_power_to_thrusters" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Raise Power to Thrusters" description="Raise Power to Thrusters" mode="press">
+      <default_binding device="keyboard_mouse">F6</default_binding>
+    </bind>
+    <bind stable_id="ship.power.raise_power_to_shields" normalized_token="raise_power_to_shields" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Raise Power to Shields" description="Raise Power to Shields" mode="press">
+      <default_binding device="keyboard_mouse">F7</default_binding>
+    </bind>
+    <bind stable_id="ship.power.reset_power_distribution" normalized_token="reset_power_distribution" context_id="ship" context="Ship" category_id="power" category="Power" action_name="Reset Power Distribution" description="Reset Power Distribution" mode="press">
+      <default_binding device="keyboard_mouse">F8</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.lock" normalized_token="lock" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Lock" description="Lock" mode="press">
+      <default_binding device="keyboard_mouse">F8</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.unlock" normalized_token="unlock" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Unlock" description="Unlock" mode="press">
+      <default_binding device="keyboard_mouse">F8</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.lock_pin_index_1" normalized_token="lock_pin_index_1" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Lock Pin Index 1" description="Lock Pin Index 1" mode="press">
+      <default_binding device="keyboard_mouse">1</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.lock_pin_index_2" normalized_token="lock_pin_index_2" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Lock Pin Index 2" description="Lock Pin Index 2" mode="press">
+      <default_binding device="keyboard_mouse">2</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.lock_pin_index_3" normalized_token="lock_pin_index_3" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Lock Pin Index 3" description="Lock Pin Index 3" mode="press">
+      <default_binding device="keyboard_mouse">3</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.pin_index_1" normalized_token="pin_index_1" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Pin Index 1" description="Pin Index 1" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + 1</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.pin_index_2" normalized_token="pin_index_2" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Pin Index 2" description="Pin Index 2" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + 2</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.pin_index_3" normalized_token="pin_index_3" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Pin Index 3" description="Pin Index 3" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + 3</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.cycle_attackers" normalized_token="cycle_attackers" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Cycle Attackers" description="Cycle Attackers" mode="cycle">
+      <default_binding device="keyboard_mouse">4</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.cycle_hostiles" normalized_token="cycle_hostiles" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Cycle Hostiles" description="Cycle Hostiles" mode="cycle">
+      <default_binding device="keyboard_mouse">5</default_binding>
+    </bind>
+    <bind stable_id="ship.targeting.cycle_friendlies" normalized_token="cycle_friendlies" context_id="ship" context="Ship" category_id="targeting" category="Targeting" action_name="Cycle Friendlies" description="Cycle Friendlies" mode="cycle">
+      <default_binding device="keyboard_mouse">6</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.mining_mode" normalized_token="mining_mode" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Mining Mode" description="Mining Mode" mode="toggle">
+      <default_binding device="keyboard_mouse">M</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.fire_mining_laser" normalized_token="fire_mining_laser" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Fire Mining Laser" description="Fire Mining Laser" mode="press">
+      <default_binding device="keyboard_mouse">Mouse Button 1</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.switch_mining_laser" normalized_token="switch_mining_laser" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Switch Mining Laser" description="Switch Mining Laser" mode="press">
+      <default_binding device="keyboard_mouse">Mouse Button 2</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.increase_mining_laser_power" normalized_token="increase_mining_laser_power" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Increase Mining Laser Power" description="Increase Mining Laser Power" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + Mouse Wheel Up</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.decrease_mining_laser_power" normalized_token="decrease_mining_laser_power" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Decrease Mining Laser Power" description="Decrease Mining Laser Power" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + Mouse Wheel Down</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.cycle_mining_laser_gimbal" normalized_token="cycle_mining_laser_gimbal" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Cycle Mining Laser Gimbal" description="Cycle Mining Laser Gimbal" mode="cycle">
+      <default_binding device="keyboard_mouse">G</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.activate_mining_consumable_slot_1" normalized_token="activate_mining_consumable_slot_1" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Activate Mining Consumable Slot 1" description="Activate Mining Consumable Slot 1" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + 1</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.activate_mining_consumable_slot_2" normalized_token="activate_mining_consumable_slot_2" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Activate Mining Consumable Slot 2" description="Activate Mining Consumable Slot 2" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + 2</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.activate_mining_consumable_slot_3" normalized_token="activate_mining_consumable_slot_3" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Activate Mining Consumable Slot 3" description="Activate Mining Consumable Slot 3" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + 3</default_binding>
+    </bind>
+    <bind stable_id="ship.mining.jettison_cargo" normalized_token="jettison_cargo" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="Jettison Cargo" description="Jettison Cargo" mode="press">
+      <default_binding device="keyboard_mouse">Left Alt + J</default_binding>
+    </bind>
+    <bind stable_id="ship.salvage.salvage_mode" normalized_token="salvage_mode" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="Salvage Mode" description="Salvage Mode" mode="toggle">
+      <default_binding device="keyboard_mouse">M</default_binding>
+    </bind>
+    <bind stable_id="ship.salvage.salvage_gimbal" normalized_token="salvage_gimbal" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="Salvage Gimbal" description="Salvage Gimbal" mode="press">
+      <default_binding device="keyboard_mouse">G</default_binding>
+    </bind>
+    <bind stable_id="ship.salvage.cycle_salvage_modifiers" normalized_token="cycle_salvage_modifiers" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="Cycle Salvage Modifiers" description="Cycle Salvage Modifiers" mode="cycle">
+      <default_binding device="keyboard_mouse">Right Mouse Button</default_binding>
+    </bind>
+    <bind stable_id="ship.salvage.relative_beam_spacing" normalized_token="relative_beam_spacing" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="Relative Beam Spacing" description="Relative Beam Spacing" mode="axis">
+      <default_binding device="keyboard_mouse">Left Alt + Mouse Wheel</default_binding>
+    </bind>
+    <bind stable_id="ship.salvage.salvage_beam_axis_toggle" normalized_token="salvage_beam_axis_toggle" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="Salvage Beam Axis Toggle" description="Salvage Beam Axis Toggle" mode="toggle">
+      <default_binding device="keyboard_mouse">Left Alt + Right Mouse Button</default_binding>
+    </bind>
+    <bind stable_id="ship.salvage.increase_beam_spacing" normalized_token="increase_beam_spacing" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="Increase Beam Spacing" description="Increase Beam Spacing" mode="unbound">
+      <default_binding device="keyboard_mouse"/>
+      <note>No default keybind.</note>
+    </bind>
+    <bind stable_id="ship.scanning.activate_scanning_mode" normalized_token="activate_scanning_mode" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Activate Scanning Mode" description="Activate Scanning Mode" mode="press">
+      <default_binding device="keyboard_mouse">V</default_binding>
+    </bind>
+    <bind stable_id="ship.scanning.increase_ping_angle" normalized_token="increase_ping_angle" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Increase Ping Angle" description="Increase Ping Angle" mode="unbound">
+      <default_binding device="keyboard_mouse"/>
+      <note>No default keybind.</note>
+    </bind>
+    <bind stable_id="ship.scanning.decrease_ping_angle" normalized_token="decrease_ping_angle" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Decrease Ping Angle" description="Decrease Ping Angle" mode="unbound">
+      <default_binding device="keyboard_mouse"/>
+      <note>No default keybind.</note>
+    </bind>
+    <bind stable_id="ship.scanning.activate_scanning" normalized_token="activate_scanning" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Activate Scanning" description="Activate Scanning" mode="press">
+      <default_binding device="keyboard_mouse">Mouse Button 1</default_binding>
+    </bind>
+    <bind stable_id="ship.scanning.scanning_ping" normalized_token="scanning_ping" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Scanning Ping" description="Scanning Ping" mode="hold">
+      <default_binding device="keyboard_mouse">V</default_binding>
+    </bind>
+    <bind stable_id="ship.scanning.increase_scanning_angle" normalized_token="increase_scanning_angle" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Increase Scanning Angle" description="Increase Scanning Angle" mode="press">
+      <default_binding device="keyboard_mouse">Mouse Wheel Up</default_binding>
+    </bind>
+    <bind stable_id="ship.scanning.decrease_scanning_angle" normalized_token="decrease_scanning_angle" context_id="ship" context="Ship" category_id="scanning" category="Scanning" action_name="Decrease Scanning Angle" description="Decrease Scanning Angle" mode="press">
+      <default_binding device="keyboard_mouse">Mouse Wheel Down</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.movement.drive_forward" normalized_token="drive_forward" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="Drive Forward" description="Drive Forward" mode="press">
+      <default_binding device="keyboard_mouse">W</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.movement.drive_backward" normalized_token="drive_backward" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="Drive Backward" description="Drive Backward" mode="press">
+      <default_binding device="keyboard_mouse">S</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.movement.turn_left" normalized_token="turn_left" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="Turn Left" description="Turn Left" mode="press">
+      <default_binding device="keyboard_mouse">A</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.movement.turn_right" normalized_token="turn_right" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="Turn Right" description="Turn Right" mode="press">
+      <default_binding device="keyboard_mouse">D</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.movement.brake" normalized_token="brake" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="Brake" description="Brake" mode="press">
+      <default_binding device="keyboard_mouse">X</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.movement.boost" normalized_token="boost" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="Boost" description="Boost" mode="hold">
+      <default_binding device="keyboard_mouse">Left Shift</default_binding>
+    </bind>
+    <bind stable_id="ground_vehicle.seat.exit_seat" normalized_token="exit_seat" context_id="ground_vehicle" context="Ground Vehicle" category_id="seat" category="Seat" action_name="Exit Seat" description="Exit Seat" mode="hold">
+      <default_binding device="keyboard_mouse">Y</default_binding>
+    </bind>
+  </entries>
+</star_citizen_keybind_master_catalog>

@@ -1,0 +1,23 @@
+To fix the build, you need to manually add Keybind_Functions.cpp to the project.
+
+In Visual Studio:
+1. Right-click on the SC_Keybinds project in Solution Explorer
+2. Select "Add" -> "Existing Item..."
+3. Navigate to and select "Keybind_Functions.cpp"
+4. Click "Add"
+
+OR
+
+Edit SC_Keybinds.vcxproj directly:
+Find this section:
+  <ItemGroup>
+	<ClCompile Include="DirectInputCapture.cpp" />
+	<ClCompile Include="SC_Keybinds.cpp" />
+  </ItemGroup>
+
+Change it to:
+  <ItemGroup>
+	<ClCompile Include="DirectInputCapture.cpp" />
+	<ClCompile Include="Keybind_Functions.cpp" />
+	<ClCompile Include="SC_Keybinds.cpp" />
+  </ItemGroup>

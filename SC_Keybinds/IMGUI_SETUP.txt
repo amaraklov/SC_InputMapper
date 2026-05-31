@@ -1,0 +1,56 @@
+# ImGui Migration - Project Setup Instructions
+
+## Manual Steps Required:
+
+### 1. Update Project Configuration
+
+You need to add the ImGui source files to your project. The easiest way:
+
+**Option A: Using Visual Studio**
+1. Open SC_Keybinds.sln in Visual Studio
+2. In Solution Explorer, right-click on "SC_Keybinds" project → Add → Existing Item
+3. Navigate to the `imgui` folder and add these files:
+   - imgui.cpp
+   - imgui_demo.cpp
+   - imgui_draw.cpp
+   - imgui_tables.cpp
+   - imgui_widgets.cpp
+   - backends/imgui_impl_win32.cpp
+   - backends/imgui_impl_dx11.cpp
+
+4. Right-click project → Properties → Configuration Properties → C/C++ → General
+5. Add to "Additional Include Directories":
+   ```
+   $(ProjectDir)..\imgui;$(ProjectDir)..\imgui\backends;%(AdditionalIncludeDirectories)
+   ```
+
+6. Go to Linker → Input → Additional Dependencies
+7. Add:
+   ```
+   d3d11.lib;d3dcompiler.lib;dxgi.lib;%(AdditionalDependencies)
+   ```
+
+**Option B: Or simply replace SC_Keybinds.cpp with SC_Keybinds_ImGui.cpp in the project:**
+1. In Solution Explorer, right-click SC_Keybinds.cpp → Exclude from Project
+2. Right-click project → Add → Existing Item → select SC_Keybinds_ImGui.cpp
+3. Then follow steps 3-7 from Option A
+
+### 2. Build Configuration
+
+Make sure you're building for x64 (ImGui works best with x64).
+
+### 3. Alternative: I can create a complete new .vcxproj file
+
+If you prefer, I can generate a complete new project file with all ImGui dependencies already configured. Just say "create new project file" and I'll do it!
+
+## What You'll Get
+
+Once configured, you'll have:
+- ✅ Beautiful, modern game-like UI
+- ✅ Star Citizen themed colors (cyan/blue/green)
+- ✅ Easy-to-use immediate mode interface
+- ✅ Smooth 60 FPS rendering
+- ✅ Docking support for advanced layouts
+- ✅ Way easier to customize than Win32
+
+The new UI will be in `SC_Keybinds_ImGui.cpp` - much cleaner code than the old Win32 version!

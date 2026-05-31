@@ -1,0 +1,42 @@
+## How to Add Background Images to SC Keybind Manager
+
+### Quick Start
+1. Take screenshots in Star Citizen (Press F12 in cockpit view)
+2. Find them in: `StarCitizen\LIVE\screenshots`
+3. Rename one to `background.jpg`
+4. Copy it to the same folder as `SC_Keybinds.exe`
+5. Restart the application
+
+### Supported Filenames (checked in order)
+- background1.jpg
+- background2.jpg  
+- background.jpg
+- sc_cockpit_1.jpg
+- sc_cockpit_2.jpg
+
+The app will use the FIRST file it finds from this list.
+
+### Tips for Best Results
+✅ Use dark, atmospheric images (cockpit interiors work great)
+✅ Resolution 1920x1080 or higher
+✅ JPEG/JPG format only
+✅ Low contrast images work better with the cyan/green text
+✅ The app adds a dark overlay automatically
+
+### Example Background Locations in Star Citizen
+Best screenshot spots:
+- Any ship cockpit (Freelancer, Cutlass, etc.)
+- Bridge of large ships
+- Space stations interior
+- Dark nebula/space views through windows
+- Quantum travel views
+
+### Testing Your Background
+After adding the image:
+1. Launch SC_Keybinds.exe
+2. The background should appear behind all controls
+3. If not, check the filename matches exactly
+4. The app outputs to console if image loading fails
+
+### No Image Available?
+If you don't have Star Citizen screenshots, the app will use a solid dark blue-black background instead. The dark theme still works perfectly without images!

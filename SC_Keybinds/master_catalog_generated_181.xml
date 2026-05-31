@@ -1,0 +1,547 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<master_catalog version="1.0">
+  <!-- Generated from Star Citizen keybind export -->
+  <bind stable_id="ship.interaction.v_eject" normalized_token="eject" context_id="ship" context="Ship" category_id="interaction" category="Interaction" action_name="v_eject" description="Eject" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.emotes.v_enter_remote_turret_1" normalized_token="enter_remote_turret_1" context_id="ship" context="Ship" category_id="emotes" category="Emotes" action_name="v_enter_remote_turret_1" description="Enter Remote Turret 1" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.emotes.v_enter_remote_turret_2" normalized_token="enter_remote_turret_2" context_id="ship" context="Ship" category_id="emotes" category="Emotes" action_name="v_enter_remote_turret_2" description="Enter Remote Turret 2" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.emotes.v_enter_remote_turret_3" normalized_token="enter_remote_turret_3" context_id="ship" context="Ship" category_id="emotes" category="Emotes" action_name="v_enter_remote_turret_3" description="Enter Remote Turret 3" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_operator_mode_cycle_back" normalized_token="operator_mode_cycle_back" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_operator_mode_cycle_back" description="Operator Mode Cycle Back" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_operator_mode_cycle_forward" normalized_token="operator_mode_cycle_forward" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_operator_mode_cycle_forward" description="Operator Mode Cycle Forward" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.lights.v_set_flight_mode" normalized_token="set_flight_mode" context_id="ship" context="Ship" category_id="lights" category="Lights" action_name="v_set_flight_mode" description="Set Flight Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_set_guns_mode" normalized_token="set_guns_mode" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_set_guns_mode" description="Set Guns Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.mining.v_set_mining_mode" normalized_token="set_mining_mode" context_id="ship" context="Ship" category_id="mining" category="Mining" action_name="v_set_mining_mode" description="Set Mining Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_set_missile_mode" normalized_token="set_missile_mode" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_set_missile_mode" description="Set Missile Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.quantum.v_set_quantum_mode" normalized_token="set_quantum_mode" context_id="ship" context="Ship" category_id="quantum" category="Quantum" action_name="v_set_quantum_mode" description="Set Quantum Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_set_salvage_mode" normalized_token="set_salvage_mode" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_set_salvage_mode" description="Set Salvage Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_set_scan_mode" normalized_token="set_scan_mode" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_set_scan_mode" description="Set Scan Mode" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_view_look_behind" normalized_token="view_look_behind" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_view_look_behind" description="View Look Behind" mode="press" actionmap="seat_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.interaction.v_close_all_doors" normalized_token="close_all_doors" context_id="ship" context="Ship" category_id="interaction" category="Interaction" action_name="v_close_all_doors" description="Close All Doors" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_cooler_throttle_down" normalized_token="cooler_throttle_down" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_cooler_throttle_down" description="Cooler Throttle Down" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_cooler_throttle_up" normalized_token="cooler_throttle_up" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_cooler_throttle_up" description="Cooler Throttle Up" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.interaction.v_lock_all_doors" normalized_token="lock_all_doors" context_id="ship" context="Ship" category_id="interaction" category="Interaction" action_name="v_lock_all_doors" description="Lock All Doors" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.interaction.v_open_all_doors" normalized_token="open_all_doors" context_id="ship" context="Ship" category_id="interaction" category="Interaction" action_name="v_open_all_doors" description="Open All Doors" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.flight.v_self_destruct" normalized_token="self_destruct" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="v_self_destruct" description="Self Destruct" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.interaction.v_unlock_all_doors" normalized_token="unlock_all_doors" context_id="ship" context="Ship" category_id="interaction" category="Interaction" action_name="v_unlock_all_doors" description="Unlock All Doors" mode="press" actionmap="spaceship_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_view_pitch" normalized_token="view_pitch" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_view_pitch" description="View Pitch" mode="press" actionmap="spaceship_view">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_view_yaw" normalized_token="view_yaw" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_view_yaw" description="View Yaw" mode="press" actionmap="spaceship_view">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_accel_range_down" normalized_token="accel_range_down" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_accel_range_down" description="Accel Range Down" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_accel_range_up" normalized_token="accel_range_up" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_accel_range_up" description="Accel Range Up" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_afterburner" normalized_token="afterburner" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_afterburner" description="Afterburner" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.flight.v_atc_loading_area_request" normalized_token="atc_loading_area_request" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="v_atc_loading_area_request" description="Atc Loading Area Request" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.flight.v_atc_request" normalized_token="atc_request" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="v_atc_request" description="Atc Request" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.flight.v_autoland" normalized_token="autoland" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="v_autoland" description="Autoland" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_deploy_landing_system" normalized_token="deploy_landing_system" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_deploy_landing_system" description="Deploy Landing System" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_ifcs_speed_limiter_abs" normalized_token="ifcs_speed_limiter_abs" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_ifcs_speed_limiter_abs" description="Ifcs Speed Limiter Abs" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_ifcs_toggle_esp" normalized_token="ifcs_toggle_esp" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_ifcs_toggle_esp" description="Ifcs Toggle Esp" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_ifcs_toggle_gforce_safety" normalized_token="ifcs_toggle_gforce_safety" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_ifcs_toggle_gforce_safety" description="Ifcs Toggle Gforce Safety" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_ifcs_vector_decoupling_off" normalized_token="ifcs_vector_decoupling_off" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_ifcs_vector_decoupling_off" description="Ifcs Vector Decoupling Off" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_ifcs_vector_decoupling_on" normalized_token="ifcs_vector_decoupling_on" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_ifcs_vector_decoupling_on" description="Ifcs Vector Decoupling On" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_ifcs_vector_decoupling_toggle" normalized_token="ifcs_vector_decoupling_toggle" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_ifcs_vector_decoupling_toggle" description="Ifcs Vector Decoupling Toggle" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_lock_rotation" normalized_token="lock_rotation" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_lock_rotation" description="Lock Rotation" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_master_mode_set_nav" normalized_token="master_mode_set_nav" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_master_mode_set_nav" description="Master Mode Set Nav" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_master_mode_set_scm" normalized_token="master_mode_set_scm" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_master_mode_set_scm" description="Master Mode Set Scm" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_pitch_up" normalized_token="pitch_up" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_pitch_up" description="Pitch Up" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_retract_landing_system" normalized_token="retract_landing_system" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_retract_landing_system" description="Retract Landing System" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_roll" normalized_token="roll" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_roll" description="Roll" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_down" normalized_token="strafe_down" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_down" description="Strafe Down" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_forward" normalized_token="strafe_forward" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_forward" description="Strafe Forward" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_lateral" normalized_token="strafe_lateral" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_lateral" description="Strafe Lateral" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_left" normalized_token="strafe_left" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_left" description="Strafe Left" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_longitudinal_invert" normalized_token="strafe_longitudinal_invert" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_longitudinal_invert" description="Strafe Longitudinal Invert" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_right" normalized_token="strafe_right" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_right" description="Strafe Right" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_up" normalized_token="strafe_up" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_up" description="Strafe Up" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_strafe_vertical" normalized_token="strafe_vertical" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_strafe_vertical" description="Strafe Vertical" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_toggle_jump_request" normalized_token="toggle_jump_request" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_toggle_jump_request" description="Toggle Jump Request" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_toggle_landing_system" normalized_token="toggle_landing_system" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_toggle_landing_system" description="Toggle Landing System" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.flight.v_transform_cycle" normalized_token="transform_cycle" context_id="ship" context="Ship" category_id="flight" category="Flight" action_name="v_transform_cycle" description="Transform Cycle" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_yaw" normalized_token="yaw" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_yaw" description="Yaw" mode="press" actionmap="spaceship_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.flight.v_toggle_qdrive_engagement" normalized_token="toggle_qdrive_engagement" context_id="other" context="Other" category_id="flight" category="Flight" action_name="v_toggle_qdrive_engagement" description="Toggle Qdrive Engagement" mode="press" actionmap="spaceship_quantum">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.hud.v_toggle_docking_mode" normalized_token="toggle_docking_mode" context_id="other" context="Other" category_id="hud" category="Hud" action_name="v_toggle_docking_mode" description="Toggle Docking Mode" mode="press" actionmap="spaceship_docking">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.v_auto_targeting_disable_short" normalized_token="auto_targeting_disable_short" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="v_auto_targeting_disable_short" description="Auto Targeting Disable Short" mode="press" actionmap="spaceship_targeting">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.v_target_cycle_attacker_fwd" normalized_token="target_cycle_attacker_fwd" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="v_target_cycle_attacker_fwd" description="Target Cycle Attacker Fwd" mode="press" actionmap="spaceship_targeting_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.v_target_cycle_friendly_fwd" normalized_token="target_cycle_friendly_fwd" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="v_target_cycle_friendly_fwd" description="Target Cycle Friendly Fwd" mode="press" actionmap="spaceship_targeting_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.v_target_under_reticle" normalized_token="target_under_reticle" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="v_target_under_reticle" description="Target Under Reticle" mode="press" actionmap="spaceship_targeting_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.v_target_hail" normalized_token="target_hail" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="v_target_hail" description="Target Hail" mode="press" actionmap="spaceship_target_hailing">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.scanning.v_invoke_ping" normalized_token="invoke_ping" context_id="other" context="Other" category_id="scanning" category="Scanning" action_name="v_invoke_ping" description="Invoke Ping" mode="press" actionmap="spaceship_radar">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_dec_scan_focus_level" normalized_token="dec_scan_focus_level" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_dec_scan_focus_level" description="Dec Scan Focus Level" mode="press" actionmap="spaceship_scanning">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.hud.v_inc_scan_focus_level" normalized_token="inc_scan_focus_level" context_id="ship" context="Ship" category_id="hud" category="Hud" action_name="v_inc_scan_focus_level" description="Inc Scan Focus Level" mode="press" actionmap="spaceship_scanning">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_scanning_trigger_scan" normalized_token="scanning_trigger_scan" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_scanning_trigger_scan" description="Scanning Trigger Scan" mode="press" actionmap="spaceship_scanning">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_decrease_mining_throttle" normalized_token="decrease_mining_throttle" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_decrease_mining_throttle" description="Decrease Mining Throttle" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_increase_mining_throttle" normalized_token="increase_mining_throttle" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_increase_mining_throttle" description="Increase Mining Throttle" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.flight.v_jettison_volatile_cargo" normalized_token="jettison_volatile_cargo" context_id="other" context="Other" category_id="flight" category="Flight" action_name="v_jettison_volatile_cargo" description="Jettison Volatile Cargo" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_mining_throttle" normalized_token="mining_throttle" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_mining_throttle" description="Mining Throttle" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.mining.v_mining_use_consumable1" normalized_token="mining_use_consumable1" context_id="other" context="Other" category_id="mining" category="Mining" action_name="v_mining_use_consumable1" description="Mining Use Consumable1" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.mining.v_mining_use_consumable2" normalized_token="mining_use_consumable2" context_id="other" context="Other" category_id="mining" category="Mining" action_name="v_mining_use_consumable2" description="Mining Use Consumable2" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.mining.v_mining_use_consumable3" normalized_token="mining_use_consumable3" context_id="other" context="Other" category_id="mining" category="Mining" action_name="v_mining_use_consumable3" description="Mining Use Consumable3" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.mining.v_toggle_mining_laser_type" normalized_token="toggle_mining_laser_type" context_id="other" context="Other" category_id="mining" category="Mining" action_name="v_toggle_mining_laser_type" description="Toggle Mining Laser Type" mode="press" actionmap="spaceship_mining">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_salvage_cycle_modifiers_left" normalized_token="salvage_cycle_modifiers_left" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_salvage_cycle_modifiers_left" description="Salvage Cycle Modifiers Left" mode="press" actionmap="spaceship_salvage">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_salvage_cycle_modifiers_right" normalized_token="salvage_cycle_modifiers_right" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_salvage_cycle_modifiers_right" description="Salvage Cycle Modifiers Right" mode="press" actionmap="spaceship_salvage">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_salvage_cycle_modifiers_structural" normalized_token="salvage_cycle_modifiers_structural" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_salvage_cycle_modifiers_structural" description="Salvage Cycle Modifiers Structural" mode="press" actionmap="spaceship_salvage">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_salvage_decrease_beam_spacing" normalized_token="salvage_decrease_beam_spacing" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_salvage_decrease_beam_spacing" description="Salvage Decrease Beam Spacing" mode="press" actionmap="spaceship_salvage">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_salvage_focus_disintegrate" normalized_token="salvage_focus_disintegrate" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_salvage_focus_disintegrate" description="Salvage Focus Disintegrate" mode="press" actionmap="spaceship_salvage">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.salvage.v_salvage_increase_beam_spacing" normalized_token="salvage_increase_beam_spacing" context_id="ship" context="Ship" category_id="salvage" category="Salvage" action_name="v_salvage_increase_beam_spacing" description="Salvage Increase Beam Spacing" mode="press" actionmap="spaceship_salvage">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="turret.hud.turret_gyromode" normalized_token="turret_gyromode" context_id="turret" context="Turret" category_id="hud" category="Hud" action_name="turret_gyromode" description="Turret Gyromode" mode="press" actionmap="turret_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="turret.interaction.turret_toggle_mouse_mode" normalized_token="turret_toggle_mouse_mode" context_id="turret" context="Turret" category_id="interaction" category="Interaction" action_name="turret_toggle_mouse_mode" description="Turret Toggle Mouse Mode" mode="press" actionmap="turret_movement">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="turret.movement.turret_esp_toggle" normalized_token="turret_esp_toggle" context_id="turret" context="Turret" category_id="movement" category="Movement" action_name="turret_esp_toggle" description="Turret Esp Toggle" mode="press" actionmap="turret_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="turret.turret.turret_limiter_rel_decrease" normalized_token="turret_limiter_rel_decrease" context_id="turret" context="Turret" category_id="turret" category="Turret" action_name="turret_limiter_rel_decrease" description="Turret Limiter Rel Decrease" mode="press" actionmap="turret_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="turret.turret.turret_limiter_rel_increase" normalized_token="turret_limiter_rel_increase" context_id="turret" context="Turret" category_id="turret" category="Turret" action_name="turret_limiter_rel_increase" description="Turret Limiter Rel Increase" mode="press" actionmap="turret_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="turret.turret.turret_limiter_toggle" normalized_token="turret_limiter_toggle" context_id="turret" context="Turret" category_id="turret" category="Turret" action_name="turret_limiter_toggle" description="Turret Limiter Toggle" mode="press" actionmap="turret_advanced">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_pip_set_lag" normalized_token="weapon_pip_set_lag" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_pip_set_lag" description="Weapon Pip Set Lag" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_pip_set_lead" normalized_token="weapon_pip_set_lead" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_pip_set_lead" description="Weapon Pip Set Lead" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_pip_toggle_lead_lag" normalized_token="weapon_pip_toggle_lead_lag" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_pip_toggle_lead_lag" description="Weapon Pip Toggle Lead Lag" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_preset_attack" normalized_token="weapon_preset_attack" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_preset_attack" description="Weapon Preset Attack" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_preset_next" normalized_token="weapon_preset_next" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_preset_next" description="Weapon Preset Next" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_preset_prev" normalized_token="weapon_preset_prev" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_preset_prev" description="Weapon Preset Prev" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_suppress_aim_assists_hold" normalized_token="weapon_suppress_aim_assists_hold" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_suppress_aim_assists_hold" description="Weapon Suppress Aim Assists Hold" mode="press" actionmap="spaceship_weapons">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_bombing_hud_range_decrease" normalized_token="weapon_bombing_hud_range_decrease" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_bombing_hud_range_decrease" description="Weapon Bombing Hud Range Decrease" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_bombing_hud_range_increase" normalized_token="weapon_bombing_hud_range_increase" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_bombing_hud_range_increase" description="Weapon Bombing Hud Range Increase" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_bombing_hud_range_reset" normalized_token="weapon_bombing_hud_range_reset" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_bombing_hud_range_reset" description="Weapon Bombing Hud Range Reset" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_cycle_missile_back" normalized_token="weapon_cycle_missile_back" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_cycle_missile_back" description="Weapon Cycle Missile Back" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_cycle_missile_fwd" normalized_token="weapon_cycle_missile_fwd" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_cycle_missile_fwd" description="Weapon Cycle Missile Fwd" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_decrease_max_missiles" normalized_token="weapon_decrease_max_missiles" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_decrease_max_missiles" description="Weapon Decrease Max Missiles" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_increase_max_missiles" normalized_token="weapon_increase_max_missiles" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_increase_max_missiles" description="Weapon Increase Max Missiles" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_launch_missile_cinematic" normalized_token="weapon_launch_missile_cinematic" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_launch_missile_cinematic" description="Weapon Launch Missile Cinematic" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_toggle_launch_missile" normalized_token="weapon_toggle_launch_missile" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_toggle_launch_missile" description="Weapon Toggle Launch Missile" mode="press" actionmap="spaceship_missiles">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_raise_level_back" normalized_token="shield_raise_level_back" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_raise_level_back" description="Shield Raise Level Back" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_raise_level_down" normalized_token="shield_raise_level_down" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_raise_level_down" description="Shield Raise Level Down" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_raise_level_forward" normalized_token="shield_raise_level_forward" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_raise_level_forward" description="Shield Raise Level Forward" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_raise_level_left" normalized_token="shield_raise_level_left" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_raise_level_left" description="Shield Raise Level Left" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_raise_level_right" normalized_token="shield_raise_level_right" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_raise_level_right" description="Shield Raise Level Right" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_raise_level_up" normalized_token="shield_raise_level_up" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_raise_level_up" description="Shield Raise Level Up" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_shield_reset_level" normalized_token="shield_reset_level" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_shield_reset_level" description="Shield Reset Level" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_countermeasure_decoy_burst_decrease" normalized_token="weapon_countermeasure_decoy_burst_decrease" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_countermeasure_decoy_burst_decrease" description="Weapon Countermeasure Decoy Burst Decrease" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_countermeasure_decoy_burst_increase" normalized_token="weapon_countermeasure_decoy_burst_increase" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_countermeasure_decoy_burst_increase" description="Weapon Countermeasure Decoy Burst Increase" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_countermeasure_decoy_launch" normalized_token="weapon_countermeasure_decoy_launch" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_countermeasure_decoy_launch" description="Weapon Countermeasure Decoy Launch" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_countermeasure_decoy_launch_panic" normalized_token="weapon_countermeasure_decoy_launch_panic" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_countermeasure_decoy_launch_panic" description="Weapon Countermeasure Decoy Launch Panic" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.weapons.v_weapon_countermeasure_noise_launch" normalized_token="weapon_countermeasure_noise_launch" context_id="ship" context="Ship" category_id="weapons" category="Weapons" action_name="v_weapon_countermeasure_noise_launch" description="Weapon Countermeasure Noise Launch" mode="press" actionmap="spaceship_defensive">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_set_off" normalized_token="power_set_off" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_set_off" description="Power Set Off" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_set_on" normalized_token="power_set_on" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_set_on" description="Power Set On" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_set_thrusters_off" normalized_token="power_set_thrusters_off" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_set_thrusters_off" description="Power Set Thrusters Off" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_set_thrusters_on" normalized_token="power_set_thrusters_on" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_set_thrusters_on" description="Power Set Thrusters On" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_throttle_max" normalized_token="power_throttle_max" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_throttle_max" description="Power Throttle Max" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_throttle_min" normalized_token="power_throttle_min" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_throttle_min" description="Power Throttle Min" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_throttle_up" normalized_token="power_throttle_up" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_throttle_up" description="Power Throttle Up" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.power.v_power_toggle" normalized_token="power_toggle" context_id="ship" context="Ship" category_id="power" category="Power" action_name="v_power_toggle" description="Power Toggle" mode="press" actionmap="spaceship_power">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ship.movement.v_cycle_pitch_ladder_mode" normalized_token="cycle_pitch_ladder_mode" context_id="ship" context="Ship" category_id="movement" category="Movement" action_name="v_cycle_pitch_ladder_mode" description="Cycle Pitch Ladder Mode" mode="press" actionmap="spaceship_hud">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.lights.v_lights" normalized_token="lights" context_id="other" context="Other" category_id="lights" category="Lights" action_name="v_lights" description="Lights" mode="press" actionmap="lights_controller">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.general.drop" normalized_token="drop" context_id="on_foot" context="On Foot" category_id="general" category="General" action_name="drop" description="Drop" mode="press" actionmap="player">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.general.inspect" normalized_token="inspect" context_id="on_foot" context="On Foot" category_id="general" category="General" action_name="inspect" description="Inspect" mode="press" actionmap="player">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.general.ship_recall" normalized_token="ship_recall" context_id="on_foot" context="On Foot" category_id="general" category="General" action_name="ship_recall" description="Ship Recall" mode="press" actionmap="player">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ground_vehicle.interaction.v_close_all_doors" normalized_token="close_all_doors" context_id="ground_vehicle" context="Ground Vehicle" category_id="interaction" category="Interaction" action_name="v_close_all_doors" description="Close All Doors" mode="press" actionmap="vehicle_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ground_vehicle.vehicle.v_horn" normalized_token="horn" context_id="ground_vehicle" context="Ground Vehicle" category_id="vehicle" category="Vehicle" action_name="v_horn" description="Horn" mode="press" actionmap="vehicle_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ground_vehicle.interaction.v_open_all_doors" normalized_token="open_all_doors" context_id="ground_vehicle" context="Ground Vehicle" category_id="interaction" category="Interaction" action_name="v_open_all_doors" description="Open All Doors" mode="press" actionmap="vehicle_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ground_vehicle.movement.v_view_pitch" normalized_token="view_pitch" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="v_view_pitch" description="View Pitch" mode="press" actionmap="vehicle_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="ground_vehicle.movement.v_view_yaw" normalized_token="view_yaw" context_id="ground_vehicle" context="Ground Vehicle" category_id="movement" category="Movement" action_name="v_view_yaw" description="View Yaw" mode="press" actionmap="vehicle_general">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_brake" normalized_token="brake" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_brake" description="Brake" mode="press" actionmap="vehicle_driver">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_move" normalized_token="move" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_move" description="Move" mode="press" actionmap="vehicle_driver">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_pitch" normalized_token="pitch" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_pitch" description="Pitch" mode="press" actionmap="vehicle_driver">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.v_yaw" normalized_token="yaw" context_id="other" context="Other" category_id="movement" category="Movement" action_name="v_yaw" description="Yaw" mode="press" actionmap="vehicle_driver">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.spectate_next_target" normalized_token="spectate_next_target" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="spectate_next_target" description="Spectate Next Target" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.targeting.spectate_prev_target" normalized_token="spectate_prev_target" context_id="other" context="Other" category_id="targeting" category="Targeting" action_name="spectate_prev_target" description="Spectate Prev Target" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.spectate_rotatepitch" normalized_token="spectate_rotatepitch" context_id="other" context="Other" category_id="movement" category="Movement" action_name="spectate_rotatepitch" description="Spectate Rotatepitch" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.spectate_rotatepitch_mouse" normalized_token="spectate_rotatepitch_mouse" context_id="other" context="Other" category_id="movement" category="Movement" action_name="spectate_rotatepitch_mouse" description="Spectate Rotatepitch Mouse" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.spectate_rotateyaw" normalized_token="spectate_rotateyaw" context_id="other" context="Other" category_id="movement" category="Movement" action_name="spectate_rotateyaw" description="Spectate Rotateyaw" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.spectate_rotateyaw_mouse" normalized_token="spectate_rotateyaw_mouse" context_id="other" context="Other" category_id="movement" category="Movement" action_name="spectate_rotateyaw_mouse" description="Spectate Rotateyaw Mouse" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.hud.spectate_zoom_in" normalized_token="spectate_zoom_in" context_id="other" context="Other" category_id="hud" category="Hud" action_name="spectate_zoom_in" description="Spectate Zoom In" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.hud.spectate_zoom_out" normalized_token="spectate_zoom_out" context_id="other" context="Other" category_id="hud" category="Hud" action_name="spectate_zoom_out" description="Spectate Zoom Out" mode="press" actionmap="spectator">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.movement.respawn" normalized_token="respawn" context_id="other" context="Other" category_id="movement" category="Movement" action_name="respawn" description="Respawn" mode="press" actionmap="default">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_agree" normalized_token="emote_agree" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_agree" description="Emote Agree" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_angry" normalized_token="emote_angry" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_angry" description="Emote Angry" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_atease" normalized_token="emote_atease" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_atease" description="Emote Atease" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_attention" normalized_token="emote_attention" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_attention" description="Emote Attention" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_blah" normalized_token="emote_blah" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_blah" description="Emote Blah" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_bored" normalized_token="emote_bored" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_bored" description="Emote Bored" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_bow" normalized_token="emote_bow" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_bow" description="Emote Bow" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_burp" normalized_token="emote_burp" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_burp" description="Emote Burp" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_cheer" normalized_token="emote_cheer" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_cheer" description="Emote Cheer" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_chicken" normalized_token="emote_chicken" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_chicken" description="Emote Chicken" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_clap" normalized_token="emote_clap" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_clap" description="Emote Clap" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_come" normalized_token="emote_come" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_come" description="Emote Come" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_cry" normalized_token="emote_cry" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_cry" description="Emote Cry" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_dance" normalized_token="emote_dance" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_dance" description="Emote Dance" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_disagree" normalized_token="emote_disagree" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_disagree" description="Emote Disagree" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_failure" normalized_token="emote_failure" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_failure" description="Emote Failure" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_flex" normalized_token="emote_flex" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_flex" description="Emote Flex" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_flirt" normalized_token="emote_flirt" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_flirt" description="Emote Flirt" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_gasp" normalized_token="emote_gasp" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_gasp" description="Emote Gasp" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_gloat" normalized_token="emote_gloat" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_gloat" description="Emote Gloat" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_greet" normalized_token="emote_greet" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_greet" description="Emote Greet" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_laugh" normalized_token="emote_laugh" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_laugh" description="Emote Laugh" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_launch" normalized_token="emote_launch" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_launch" description="Emote Launch" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_point" normalized_token="emote_point" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_point" description="Emote Point" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_rude" normalized_token="emote_rude" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_rude" description="Emote Rude" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_salute" normalized_token="emote_salute" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_salute" description="Emote Salute" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_sit" normalized_token="emote_sit" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_sit" description="Emote Sit" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_sleep" normalized_token="emote_sleep" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_sleep" description="Emote Sleep" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_smell" normalized_token="emote_smell" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_smell" description="Emote Smell" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_taunt" normalized_token="emote_taunt" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_taunt" description="Emote Taunt" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_threaten" normalized_token="emote_threaten" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_threaten" description="Emote Threaten" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_wait" normalized_token="emote_wait" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_wait" description="Emote Wait" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_wave" normalized_token="emote_wave" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_wave" description="Emote Wave" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="on_foot.emotes.emote_whistle" normalized_token="emote_whistle" context_id="on_foot" context="On Foot" category_id="emotes" category="Emotes" action_name="emote_whistle" description="Emote Whistle" mode="press" actionmap="player_emotes">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.general.pc_focus" normalized_token="pc_focus" context_id="other" context="Other" category_id="general" category="General" action_name="pc_focus" description="Pc Focus" mode="press" actionmap="player_choice">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.interaction.pc_interaction_mode" normalized_token="pc_interaction_mode" context_id="other" context="Other" category_id="interaction" category="Interaction" action_name="pc_interaction_mode" description="Pc Interaction Mode" mode="press" actionmap="player_choice">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+  <bind stable_id="other.general.pc_select" normalized_token="pc_select" context_id="other" context="Other" category_id="general" category="General" action_name="pc_select" description="Pc Select" mode="press" actionmap="player_choice">
+    <default_binding device="unknown">Not Set</default_binding>
+  </bind>
+</master_catalog>
